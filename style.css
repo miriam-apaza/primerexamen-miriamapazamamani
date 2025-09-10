@@ -1,0 +1,169 @@
+/* Estilos generales */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+}
+
+.page-container {
+    width: 90%;
+    max-width: 1000px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+/* Header (Encabezado) */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Main Content (Contenido principal) */
+.main-content {
+    padding: 20px;
+}
+
+/* Hero Section (Eslogan) */
+.hero-section {
+    background-color: #e0e0e0;
+    padding: 50px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* Products Section (Productos) */
+.products-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.product-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr; /* Por defecto, una columna para móviles */
+}
+
+.product-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-image {
+    width: 100%;
+    height: 150px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.product-name {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.product-price {
+    margin: 5px 0 15px;
+    color: #555;
+}
+
+.buy-button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #555;
+}
+
+/* Footer (Pie de página) */
+.footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #ccc;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Media Queries para escritorio */
+@media (min-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr); /* Tres columnas para escritorio */
+    }
+}
+
+
+/* Ocultar el skip link por defecto */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  
+  /* Mostrar el skip link cuando es enfocado */
+  .skip-link:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    left: auto;
+    top: auto;
+    padding: 10px;
+    background-color: #f1f1f1;
+    color: #333;
+    z-index: 1000;
+    border: 2px solid blue;
+  }
+  
+  /* Mejorar el foco de todos los elementos interactivos */
+  a:focus, button:focus, input:focus, select:focus {
+    outline: 2px solid blue; /* Un borde claro para mostrar el foco */
+    outline-offset: 2px;
+  }
